@@ -1,0 +1,15 @@
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/bin/Debug/net10.0/Staticstructures
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/bin/Debug/net10.0/Staticstructures.deps.json
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/bin/Debug/net10.0/Staticstructures.runtimeconfig.json
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/bin/Debug/net10.0/Staticstructures.dll
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/bin/Debug/net10.0/Staticstructures.pdb
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/Staticstructures.GeneratedMSBuildEditorConfig.editorconfig
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/Staticstructures.AssemblyInfoInputs.cache
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/Staticstructures.AssemblyInfo.cs
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/Staticstructures.csproj.CoreCompileInputs.cache
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/Staticstructures.sourcelink.json
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/Staticstructures.dll
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/refint/Staticstructures.dll
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/Staticstructures.pdb
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/Staticstructures.genruntimeconfig.cache
+/home/leykun/Desktop/ year 2026-2027/object oriented programming/CS-_Data_structures/Staticstructures/obj/Debug/net10.0/ref/Staticstructures.dll

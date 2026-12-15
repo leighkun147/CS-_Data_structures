@@ -41,3 +41,40 @@ public class Holdsclass : Iexpectclass<Container>
     }
         
 }
+
+
+
+//where T : new()
+public interface Iexpect<Type> where Type : new()
+{
+ //  the class  
+ Type Createdefault();  
+}
+
+//the class running this interface must bring a class with a certain prop
+namespace prop_generic_interface
+{
+    //interface one the classes must share 
+    public interface IhaveID<Type>
+    {
+        Type Id {get; set;}
+    }
+    //clases will implement this in this way 
+    public class Implementer : IhaveID<int>
+    {
+         public int Id {get; set;}
+    }//we continue defining classes this way 
+    //interface for other classes 
+    public interface IgeneralInterface<Type> where Type : class, IhaveID<Type>
+    {
+        void Getinfo();
+    }
+    //other class getting use of this interface 
+    public class Excuter: IgeneralInterface<Implementer>
+    {
+        public void Getinfo()
+        {
+            System.Console.WriteLine("info!!");
+        }   
+    } 
+}
