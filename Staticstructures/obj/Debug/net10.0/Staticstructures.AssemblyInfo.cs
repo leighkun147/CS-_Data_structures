@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Staticstructures")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3d8965b0e62e753233818cb6e6758d149692b09")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7b71439d537c7af36f8363e22634c6544fad1dd7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Staticstructures")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Staticstructures")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
